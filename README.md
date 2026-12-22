@@ -1,0 +1,39 @@
+# Topasu Candle
+
+**A little glow, a lot of joy.**
+
+Topasu Candle is a candle-brand concept built around colorful, cozy container candles: fragrance, wax color, and a designed glass vessel come together as one giftable product.
+
+> **Project status:** Brand and product concept in development. Product specifications are starting points, not validated manufacturing instructions. Complete vessel, wick, burn, labeling, and regulatory checks before selling.
+
+## Brand direction
+
+- **Personality:** warm, modern, cheerful, and giftable
+- **Visual direction:** soft shapes, clean typography, and simple designs that work across vessel sizes
+- **Starter palette:** cream `#F5F0E8`, peach `#E9B49B`, pale yellow `#F1D778`, lilac `#C9B8D9`, sage `#A7B39A`, and deep plum `#49364F`
+- **Tagline:** “A little glow, a lot of joy.”
+
+## First collection: The Cozy Edit
+
+| Candle | Wax color | Vessel direction | Fragrance direction |
+| --- | --- | --- | --- |
+| Soft Vanilla | Cream | Peach-toned glass | Soft vanilla |
+| Citrus Bloom | Pale yellow | Cream glass with a simple floral motif | Bright citrus with floral notes |
+| Quiet Lavender | Soft lilac | Glass with sage accents | Lavender |
+
+Offer each design in small, medium, and large vessels. Keep the motif and label system consistent across sizes.
+
+See [The Cozy Edit](products/cozy-edit.md) for the product brief and [Production and safety](guides/production-and-safety.md) for a cautious development workflow.
+
+## Early priorities
+
+1. Research customers, competitors, and local requirements.
+2. Select candle-rated vessels, wax, fragrance oils, and compatible wicks from reputable suppliers.
+3. Make and document prototypes; test each scent, dye, wick, and vessel-size combination.
+4. Calculate full costs before setting prices.
+5. Finalize labels, packaging, product photography, and sales channels after testing.
+
+## Repository contents
+
+- `products/cozy-edit.md` — collection design brief
+- `guides/production-and-safety.md` — prototype workflow and safety checkpoints
