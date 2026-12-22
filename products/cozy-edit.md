@@ -29,7 +29,9 @@ The Cozy Edit is Topasu Candle’s first collection: three welcoming fragrance d
 
 ## Size system
 
-Start with three vessel sizes: small, medium, and large. Choose actual vessels based on availability, safe intended use, and testing—not appearance alone. Record each vessel’s inside diameter, usable fill weight, and tested wick for every approved formula.
+For the U.S. launch, use **4 oz, 8 oz, and 12 oz net candle fill** as the proposed small, medium, and large sizes. These are net candle contents, not the glass vessel’s water capacity. Confirm each finished candle’s net weight on a scale and review label declarations for the sales market.
+
+This creates nine scent-size combinations. Choose actual vessels based on candle-rated use, dimensions, and testing—not appearance alone. Record each vessel’s inside diameter, usable fill weight, and tested wick for every approved formula. A different vessel diameter or formula may require a different wick and fresh testing.
 
 Use the same label placement, typography, and motif proportions across sizes. Scale the artwork to fit each vessel without placing decoration near the rim or flame.
 

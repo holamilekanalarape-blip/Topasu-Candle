@@ -21,9 +21,9 @@ Topasu Candle is a candle-brand concept built around colorful, cozy container ca
 | Citrus Bloom | Pale yellow | Cream glass with a simple floral motif | Bright citrus with floral notes |
 | Quiet Lavender | Soft lilac | Glass with sage accents | Lavender |
 
-Offer each design in small, medium, and large vessels. Keep the motif and label system consistent across sizes.
+Offer each design in **4 oz, 8 oz, and 12 oz net candle-fill sizes**. This creates nine scent-size combinations. Keep the motif and label system consistent across sizes.
 
-See [The Cozy Edit](products/cozy-edit.md) for the product brief and [Production and safety](guides/production-and-safety.md) for a cautious development workflow.
+See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, and the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints.
 
 ## Early priorities
 
@@ -37,3 +37,4 @@ See [The Cozy Edit](products/cozy-edit.md) for the product brief and [Production
 
 - `products/cozy-edit.md` — collection design brief
 - `guides/production-and-safety.md` — prototype workflow and safety checkpoints
+- `guides/us-launch-plan.md` — U.S. size lineup, testing matrix, and launch checklist
