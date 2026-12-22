@@ -23,7 +23,7 @@ Topasu Candle is a candle-brand concept built around colorful, cozy container ca
 
 Offer each design in **4 oz, 8 oz, and 12 oz net candle-fill sizes**. This creates nine scent-size combinations. Keep the motif and label system consistent across sizes.
 
-See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, and the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints.
+See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints, and the [prototype order checklist](guides/prototype-order.md) for sourcing samples.
 
 ## Early priorities
 
@@ -38,3 +38,4 @@ See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production an
 - `products/cozy-edit.md` — collection design brief
 - `guides/production-and-safety.md` — prototype workflow and safety checkpoints
 - `guides/us-launch-plan.md` — U.S. size lineup, testing matrix, and launch checklist
+- `guides/prototype-order.md` — sample-buying checklist and budget planner
