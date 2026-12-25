@@ -25,7 +25,7 @@ Topasu Candle is a candle-brand concept built around colorful, cozy container ca
 
 Offer each design in **4 oz, 8 oz, and 12 oz net candle-fill sizes**. This creates fifteen scent-size combinations. Keep the motif and label system consistent across sizes.
 
-The two added scent directions are concepts to evaluate, not verified market leaders or finalized formulas. See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints, the [prototype order checklist](guides/prototype-order.md) for sourcing samples, and the [vessel supplier inquiry](guides/vessel-supplier-inquiry.md) to request quotes.
+The two added scent directions are concepts to evaluate, not verified market leaders or finalized formulas. See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints, the [prototype order checklist](guides/prototype-order.md) for sourcing samples, the [vessel supplier inquiry](guides/vessel-supplier-inquiry.md) for vessel quotes, and the [manufacturer outreach draft](guides/manufacturer-outreach.md) and [co-founder role brief](guides/cofounder-role-brief.md) for partner discussions.
 
 ## Early priorities
 
@@ -42,3 +42,5 @@ The two added scent directions are concepts to evaluate, not verified market lea
 - `guides/us-launch-plan.md` — U.S. size lineup, testing matrix, and launch checklist
 - `guides/prototype-order.md` — sample-buying checklist and budget planner
 - `guides/vessel-supplier-inquiry.md` — supplier questions and quote-request template
+- `guides/manufacturer-outreach.md` — contract/private-label manufacturing inquiry
+- `guides/cofounder-role-brief.md` — draft co-founder scope and discussion guide
