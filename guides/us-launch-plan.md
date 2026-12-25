@@ -12,13 +12,15 @@ Use the following net candle-fill weights as the starting size range:
 | Medium | 8 oz |
 | Large | 12 oz |
 
-With three fragrances, this creates nine scent-size combinations:
+With five fragrances, this creates fifteen scent-size combinations:
 
 | Product | 4 oz | 8 oz | 12 oz |
 | --- | --- | --- | --- |
 | Soft Vanilla | Test | Test | Test |
 | Citrus Bloom | Test | Test | Test |
 | Quiet Lavender | Test | Test | Test |
+| Amber Veil | Test | Test | Test |
+| Fresh Linen | Test | Test | Test |
 
 The ounce sizes refer to finished candle net contents, not vessel capacity. Select and weigh vessels separately. Record the actual net fill for each approved batch.
 
@@ -35,7 +37,7 @@ The ounce sizes refer to finished candle net contents, not vessel capacity. Sele
 ## Development sequence
 
 1. Select one candle-rated vessel geometry for each size and document its supplier, model, diameter, and fill weight.
-2. Prototype all nine combinations. Keep wax system and fragrance load within supplier guidance; record the exact wick, dye, fragrance, and batch details.
+2. Prototype all fifteen combinations. Keep wax system and fragrance load within supplier guidance; record the exact wick, dye, fragrance, and batch details.
 3. Complete and document appropriate burn and vessel testing for every combination. Repeat testing after a meaningful material, supplier, vessel, or process change.
 4. Reject any setup that shows unsafe or inconsistent performance; do not sell unvalidated prototypes.
 5. Calculate costs and price each size, including materials, labor, packaging, shipping supplies, platform fees, and expected waste.

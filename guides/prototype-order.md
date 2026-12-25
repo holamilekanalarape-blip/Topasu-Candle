@@ -7,8 +7,8 @@ Use this checklist to source samples for the first U.S. prototype round. Budget 
 | Category | Starting request | Confirm before buying |
 | --- | --- | --- |
 | Glass vessels | Candle-rated sample vessels for 4 oz, 8 oz, and 12 oz net candle fill | Intended candle use, inner diameter, dimensions, usable fill guidance, supplier documentation, sample availability, and shipping cost |
-| Container wax | One container-wax system for all three scents and sizes | Technical instructions, fragrance-load limit, recommended processing guidance, and supplier support |
-| Fragrance | Candle-formulated vanilla, citrus-floral, and lavender oils | Candle-use guidance, safety documentation, and compatibility information for the chosen wax |
+| Container wax | One container-wax system for all five scents and three sizes | Technical instructions, fragrance-load limit, recommended processing guidance, and supplier support |
+| Fragrance | Candle-formulated vanilla, citrus-floral, lavender, perfume-style amber/woods, and fresh-linen oils | Candle-use guidance, safety documentation, and compatibility information for the chosen wax |
 | Wicks | Supplier-recommended wick samples for each vessel diameter and wax | Sizing guidance and whether multiple wick candidates should be tested |
 | Candle dye | Cream, pale yellow, and lilac candle dye | Wax compatibility, recommended use, and color samples |
 | Basic tools | Scale, thermometer, pouring pitcher, wick-centering tools, and protective equipment if not already owned | Suitability for candle-making and safe handling |
@@ -36,4 +36,4 @@ If you already own tools, put that allowance toward enough samples for repeat te
 - Keep each product’s supplier and lot information for the batch records.
 - Buy samples only. Do not buy bulk packaging or production quantities until the formulas, vessels, labeling, and safety checks are complete.
 
-The test matrix is **three scents × three sizes = nine combinations**. Ask a qualified candle-testing laboratory or product-safety professional how many samples and burn cycles are appropriate; one candle per combination should not be assumed to complete validation.
+The test matrix is **five scents × three sizes = fifteen combinations**. Ask a qualified candle-testing laboratory or product-safety professional how many samples and burn cycles are appropriate; one candle per combination should not be assumed to complete validation.

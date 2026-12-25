@@ -18,7 +18,7 @@ This guide is a product-development checklist, not a certified formula or substi
 5. Secure the wick centrally and pour according to the wax supplier’s guidance.
 6. Allow the candle to cool and cure as directed. Trim and prepare it according to the wick supplier’s instructions.
 
-Do not treat one scent or vessel-size test as validation for another. Test all three fragrances in all three sizes, and repeat testing after changing the wax, wick, dye, fragrance load, vessel, or other meaningful part of a formula.
+Do not treat one scent or vessel-size test as validation for another. Test all five fragrances in all three sizes, and repeat testing after changing the wax, wick, dye, fragrance load, vessel, or other meaningful part of a formula.
 
 ## 3. Evaluate each test candle
 

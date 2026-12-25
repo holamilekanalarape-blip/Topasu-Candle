@@ -20,10 +20,12 @@ Topasu Candle is a candle-brand concept built around colorful, cozy container ca
 | Soft Vanilla | Cream | Peach-toned glass | Soft vanilla |
 | Citrus Bloom | Pale yellow | Cream glass with a simple floral motif | Bright citrus with floral notes |
 | Quiet Lavender | Soft lilac | Glass with sage accents | Lavender |
+| Amber Veil | Warm blush | Glass with deep-plum accents | Perfume-style bergamot, rose, amber, and woods |
+| Fresh Linen | Pale blue | Cream glass with a simple blue-line motif | Airy cotton, white tea, and soft musk |
 
-Offer each design in **4 oz, 8 oz, and 12 oz net candle-fill sizes**. This creates nine scent-size combinations. Keep the motif and label system consistent across sizes.
+Offer each design in **4 oz, 8 oz, and 12 oz net candle-fill sizes**. This creates fifteen scent-size combinations. Keep the motif and label system consistent across sizes.
 
-See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints, the [prototype order checklist](guides/prototype-order.md) for sourcing samples, and the [vessel supplier inquiry](guides/vessel-supplier-inquiry.md) to request quotes.
+The two added scent directions are concepts to evaluate, not verified market leaders or finalized formulas. See [The Cozy Edit](products/cozy-edit.md) for the product brief, [Production and safety](guides/production-and-safety.md) for a cautious development workflow, the [U.S. launch plan](guides/us-launch-plan.md) for market-specific checkpoints, the [prototype order checklist](guides/prototype-order.md) for sourcing samples, and the [vessel supplier inquiry](guides/vessel-supplier-inquiry.md) to request quotes.
 
 ## Early priorities
 
